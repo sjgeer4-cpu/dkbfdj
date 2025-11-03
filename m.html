@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تنبيهات المهام</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>قائمة المهام والتنبيهات</h1>
+
+    <div class="task-form">
+      <input type="text" id="taskInput" placeholder="اكتب المهمة هنا..." />
+      <select id="prioritySelect">
+        <option value="normal">عادية</option>
+        <option value="important">مهمة</option>
+        <option value="urgent">عاجلة</option>
+      </select>
+      <input type="time" id="alertTime" />
+      <button id="addTaskBtn">إضافة</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <audio id="alertSound" src="alert.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
